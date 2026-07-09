@@ -1,16 +1,38 @@
-## Hi there 👋
+# Fernando Figueiredo
 
-<!--
-**FernandoFigdev/FernandoFigdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer | Python | Software Engineering
 
-Here are some ideas to get you started:
+Acredito que boas soluções começam pela compreensão do problema.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Por isso, utilizo este espaço para desenvolver aplicações, documentar projetos e registrar minha evolução como desenvolvedor.
+
+Meu foco está na construção de sistemas backend utilizando Python, aplicando princípios de Engenharia de Software para criar soluções organizadas, sustentáveis e bem documentadas.
+
+---
+
+## Featured Projects
+
+- Portal do Aluno
+- Biblioteca Virtual
+
+---
+
+## Main Technologies
+
+Python • Django • PostgreSQL • REST APIs • Git • Linux
+
+---
+
+## Current Focus
+
+- Backend Development
+- Software Engineering
+- Data Science
+
+---
+
+## Contact
+
+LinkedIn
+
+Email
