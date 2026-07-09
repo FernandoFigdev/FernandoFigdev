@@ -2,37 +2,15 @@
 
 Backend Developer | Python | Software Engineering
 
-Acredito que boas soluções começam pela compreensão do problema.
+Building organized backend solutions.
 
-Por isso, utilizo este espaço para desenvolver aplicações, documentar projetos e registrar minha evolução como desenvolvedor.
-
-Meu foco está na construção de sistemas backend utilizando Python, aplicando princípios de Engenharia de Software para criar soluções organizadas, sustentáveis e bem documentadas.
-
----
-
-## Featured Projects
+### Featured Projects
 
 - Portal do Aluno
 - Biblioteca Virtual
 
----
+### Tech
 
-## Main Technologies
+Python • Django • PostgreSQL • Git
 
-Python • Django • PostgreSQL • REST APIs • Git • Linux
-
----
-
-## Current Focus
-
-- Backend Development
-- Software Engineering
-- Data Science
-
----
-
-## Contact
-
-LinkedIn
-
-Email
+🔗 <a href="https://www.linkedin.com/in/fernandofigueiredo-dev/">Linkedin<a/>
